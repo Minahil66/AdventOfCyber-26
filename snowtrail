@@ -1,0 +1,14 @@
+Day 1:
+5 tasks to map to the right device:
+Repair a heavy 4k video - workstation
+Check the network logs - use command grep "05:XX" /var/logs/network.logs - on server terminal
+Repair an image - on desktop, workstation is too great for the task.
+Use a laptop to recover an SSD of a damanged computer .
+scan the QR code on the phone- Ops it was an email by the hacker - youve been phished - great
+
+Select 3 IoT devices:
+Thermostate
+Printer
+Smart Music Player
+
+done.
