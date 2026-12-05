@@ -1,0 +1,17 @@
+DAY 4: /Home Alone
+TASK 2:
+system and user check: whoami & hostname
+check the current directory- pwd
+list down th fies and folders in the corrent directory- ls -a
+read the interesting files- cat notes.txt..etc
+check the uptime of the system: uptime -a 
+check the services running: systemctl status- found apache2
+check apache2-  systemctl status apache2
+check the web server folder- cd /var/www/
+list down the files- ls -a -> found ecto1 -> cd ecto1 -> found a shell script 
+Check the script first: cat call-ecto1.sh
+"says if you enter following words: secret or code etc: youll be given the flag: THM{m3rry_chr1stm4s_mcsk1dy}"
+either run the script or not, you found the flag regardless.
+(./call-scto1.sh -> to run the script)
+
+done.
