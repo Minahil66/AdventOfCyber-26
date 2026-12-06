@@ -1,4 +1,5 @@
-Warm up:
+Warm up: 
+
 5 tasks to map to the right device:
 Repair a heavy 4k video - workstation
 Check the network logs - use command grep "05:XX" /var/logs/network.logs - on server terminal
