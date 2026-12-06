@@ -1,4 +1,4 @@
-DAY 4: /Home Alone
+DAY 4: ./Home Alone
 TASK 2:
 system and user check: whoami & hostname
 check the current directory- pwd
