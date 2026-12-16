@@ -1,0 +1,20 @@
+DAY 15: Who Turned Out the Lights?
+
+TASK 2:
+Packets
+IP address
+PCAP
+
+TASK 3:
+http
+Destination
+welcome
+townhall:gingerbread
+
+TASK 4:
+GET-Bandits/1.0
+/admin/blackout
+gridops:blackOut
+THM{gr1d_g03s_d4rk_1n_w4r3v1ll3}
+
+RECOMMANDED ROOMS: TShark and Traffic Analysis Essesntials
