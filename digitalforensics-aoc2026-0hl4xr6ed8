@@ -1,0 +1,18 @@
+DAY 17: Unwrap The Evidence
+
+TASK 2:
+Data
+JPEG
+FF D8 FF -> file -> table lookup for magic byte -> its JFIF -> hexedit -> first 3 bytes -> ctrl x -> open file after restoration
+OPERATION-BLACKOUT
+
+TASK 3: exiftool -DateTimeOriginal -GPSPosition
+2026:12:15 03:47:22
+london
+
+TASK 4: strings, binwalk, unzip, 
+bl4ck0ut
+ZIP 
+10.10.13.37
+grid lockout
+
