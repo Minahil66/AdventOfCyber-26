@@ -1,0 +1,25 @@
+DAY 18: Homemade
+living of the land binaries and scripts, certutil, schtasks, invoke-expression (IEX)
+Prerequisites: AoC Day 16 (log analysis) & /sysmon room
+TASK 2:
+LOLBAS
+
+TASK 3:
+explorer.exe
+http://179.197.236.7/update.ps1
+IEX
+
+TASK 4:
+-urlcache -split -f
+C:\Windows\stage2.exe
+
+TASK 5:
+schtasks.exe
+SYSTEM
+
+RECOMMENDED ROOMS:
+/livingofftheland
+/livingoffthelandattacks
+/pyramidofpain
+/metasploitbasics
+/sysmon
